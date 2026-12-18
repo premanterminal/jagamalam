@@ -1,0 +1,31 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.5",
+ "version": 1,
+ "components": [
+  {
+   "type": "library",
+   "name": "cve-monitor",
+   "version": "bf9e2d6ea4c881a1afa9561c1b535f58c2423cfe",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "owasp-security-audit-skill",
+   "version": "c12d520a55d35439289c7f3bd5980ace81dcb477",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ]
+  }
+ ]
+}

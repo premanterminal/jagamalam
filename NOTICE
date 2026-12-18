@@ -1,0 +1,7 @@
+jagamalam
+Copyright 2026 jagamalam contributors
+
+Includes:
+- cve-monitor, MIT, Copyright (c) 2026 Zentry (vendor/cve-monitor, see its LICENSE)
+- OWASP Security Audit Skill, Apache-2.0, Copyright 2026 Shoaib Hassan
+  (skills/owasp-security-audit, see its LICENSE and NOTICE; .github folder removed)
